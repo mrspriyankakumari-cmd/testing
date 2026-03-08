@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+function openWin() {
+
+window.open("file:///C:/Users/Priyanka/Downloads/hello.html");
+}
+function calculateDifference() {
+let a = document.getElementById("firstNum").value;
+let b = document.getElementById("secondNum").value;
+let sub = a - b;
+document.getElementById("result").textContent = sub;
+}
+</script>
+<title> This is title. </title>
+<style>
+body{background-color:green; color: White;}
+</style>
+</head>
+<body>
+ <h1 style= text-align:center> This is heading. </h1>
+ <p style= text-align:center> This is paragraph. </p>
+<div style= "text-align:center">
+<a href="file:///C:/Users/Priyanka/Downloads/hello.html">click here</a>
+</div>
+ <h1> This is heading but second. </h1>
+ <p> this is paragraph but second.<br> br tag is used to break the line </p>
+<hr>
+<form>
+<input type="button" value=" When you will click hello webpage will be open" onclick="openWin()">
+<hr>
+<h1>To compute the difference between two numbers entered by the user (calculator)</h1>
+<p>1st no </p>
+<input type="number" id="firstNum">
+<p>2nd no </p>
+<input type="number" id="secondNum">
+<p>
+</p>
+<button type="button" onclick="calculateDifference()">Calculate</button>
+</form>
+<p>Difference of two numbers is: <span id="result"></span></p>
+<hr>
+<img src="file:///C:/Users/Priyanka/Downloads/AYUSH%20GIRL_batcheditor_fotor.jpg" alt="if any error happend while desplaying image so this will be shown" width="500" height="600">
+<hr>
+<video src="C:\Users\Priyanka\OneDrive\Pictures\Camera Roll\WIN_20260307_12_34_09_Pro.mp4" controls/>
+<form>
+  <input type="button" value=" When you will click hello webpage will be open" onclick="openWin()">
+</form>
+You can write something here also So like paragraph third.
+</body>
+</html>
+you can write something here also But mixing two paragraph third.
